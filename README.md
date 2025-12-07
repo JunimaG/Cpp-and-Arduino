@@ -1,4 +1,4 @@
-# 🚀 Proyectos en C++ con Arduino Uno
+# 🚀 C++ con Arduino Uno
 
 Bienvenido a este repositorio dedicado al desarrollo de proyectos utilizando **Arduino Uno** y programación en **C++**. Aquí encontrarás ejemplos prácticos, código bien estructurado y explicaciones claras para aprender, experimentar y crear tus propios sistemas embebidos.
 
