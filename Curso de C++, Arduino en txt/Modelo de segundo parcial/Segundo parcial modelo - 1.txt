@@ -1,0 +1,155 @@
+- Modelo de segundo parcial de "Introducción a la programación"
+  ------------------------------------------------------------
+
+1. Imprimir vía serial los números del 40 al 90. Al finalizar enviar 
+   un mensaje indicando “Proceso finalizado”. 
+
+   Void Setup () {
+       Serial.begin(9600);
+   }
+   
+   Void loop () {
+      for (int i = 40; i <= 90; i++) {
+         Serial.println(i);
+         delay(1000);
+      }
+   Serial.printl("Proceso finalizado.");
+   While (verdadero);
+   }
+--------------------------------------------------------------------------
+2. Generar un programa que imprima vía serial los números pares, entre 
+   el 40 y el 90.
+
+   int a = 40
+   int b = 90
+   
+   Void setup () {
+       Serial.begin(9600);
+       Serial.println("Evaluando números entre a y b...");
+       for (int i = a; i <= b; i++) {
+           if (i % 2 == 0) {
+              Serial.print (i);
+           }
+       }
+       Serial.printl("Proceso finalizado");
+   }
+   
+   Void loop () {
+       // No se necesita repetir.
+   }
+-----------------------------------------------------------------------------
+3. Generar otro programa que imprima vía serial los números impares, entre 
+   el 40 y el 90.
+
+   int a = 40
+   int b = 90
+   
+   Void setup () {
+       Serial.begin(9600);
+       Serial.println("Evaluando números entre a y b...");
+       for (int i = a; i <= b; i++) {
+           if (i % 2 == 1) {
+              Serial.print (i);
+           }
+       }
+       Serial.printl("Proceso finalizado");
+   }
+   
+   Void loop () {
+       // No se necesita repetir.
+   }
+-------------------------------------------------------------------------------
+4. Escriba una función que permita encender y apagar un led en el terminal 8 
+   del Arduino.
+
+   Void encenderLed () {
+       digitalwrite (8, HIGH);
+       Serial.println ("Led encendido.");
+       delay(1000);
+       digitalwrite(8, LOW);
+       Serial.printl ("Led apagado.");
+   }
+
+   Void setup () {
+       Serial.begin (9600);
+       pinMode (8, OUTPUT);
+       Serial.println ("Iniciando secuencia...");
+   }
+   
+   Void loop () {
+       encenderApagarLed ();
+   }
+-------------------------------------------------------------------------------------
+5. Generar un programa que me devuelva los múltiplos del 11.
+
+   int a = 11;
+   
+   Void setup () {
+       Serial.begin (9600);
+       While (Serial.available () == 0) {}
+       a = Serial.parseInt ();
+
+       Serial.print ("Generando tabla de a...");
+       Serial.println (a);
+
+       for (int i = a; i <= 10; i++) {
+          int resultado = a * i;
+          Serial.print (a);
+          Serial.print ("x");
+          Serial.print (i);
+          Serial.print ("=");
+          Serial.print (resultado);
+       }
+       Serial.println ("Proceso finalizado.");
+   }
+
+   Void loop () {
+       // No se necesita repetir. 
+   }
+--------------------------------------------------------------------------------------
+6. Dadas las siguientes resistencias indicar que colores la componen, la tolerancia 
+   la eligen ustedes:
+      a. 440 Ω
+      b. 1700 Ω
+      c. 2540 Ω
+      d. 1100 Ω
+
+    Recordatorio código 4 bandas:
+          Banda - 1: Primer dígito.
+          Banda - 2: Segundo dígito.
+          Banda - 3: Multiplicador.
+          Banda - 4: Tolerancia (oro = 5%, plata = 10%).
+      
+     a. 440 Ω:
+           Dígitos: 4, 4 → 44
+           Multiplicador: 44 × 10^1 = 440 → multiplicador = 1 → marrón. 
+           Colores: amarillo (4), amarillo (4), marrón (x10), oro (5%).
+           → Amarillo - Amarillo - Marrón - Oro.
+           
+     b. 1700 Ω:
+           Dígitos: 1, 7 → 17
+           Multiplicador: 17 × 10^2 = 1700 → multiplicador = 100 → rojo.
+           Colores: marrón (1), violeta (7), rojo (x100), oro (5%).
+           → Marrón - Violeta - Rojo - Oro.
+           
+     c. 2540 Ω:
+           Dígitos: 2, 5, 4 → 254
+           Multiplicador: 25 × 10^2 = 2500 → pero necesitamos 2540, 
+                          redondeamos a 2 dígitos significativos. 
+           Colores: rojo (2), verde (5), rojo (x100), oro.
+           → Rojo - Verde - Rojo - Oro.
+
+     d. 1100 Ω:
+           Dígitos: 1, 1 → 11
+           Multiplicador: 11 x 10^2 = 1100 → multiplicador = 100 → rojo.
+           Colores: marrón (1), marrón (1), rojo (x100), oro (5%).
+           → Marrón - Marrón - Rojo - Oro.
+
+
+
+
+
+
+
+
+   
