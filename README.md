@@ -1,22 +1,18 @@
-# 🚀 C++ con Arduino Uno
+# C++ y Arduino Uno
+Repositorio dedicado al estudio y la práctica de programación en C++, junto con su aplicación en la plataforma Arduino Uno. Contiene apuntes teóricos, ejercicios resueltos y prácticas que abarcan fundamentos de programación, estructuras de datos, lógica computacional y conceptos de electrónica.
 
-Bienvenido a este repositorio dedicado al desarrollo de proyectos utilizando **Arduino Uno** y programación en **C++**. Aquí encontrarás ejemplos prácticos, código bien estructurado y explicaciones claras para aprender, experimentar y crear tus propios sistemas embebidos.
+## Objetivos
+- **Consolidar los fundamentos del lenguaje C++.
+- **Aplicar estructuras de control, funciones y operadores en la resolución de problemas.
+- **Comprender conceptos de programación aplicados a Arduino.
+- **Integrar conocimientos de programación, matemáticas y electrónica mediante ejercicios prácticos.
 
-## 🎯 Objetivo del repositorio
-Este repositorio busca servir como un recurso educativo y práctico para:
-- Comprender cómo funciona Arduino Uno a nivel de hardware y software.
-- Aprender a programar en C++ aplicando conceptos fundamentales y avanzados.
-- Explorar proyectos reales que integran sensores, actuadores y comunicación.
-- Fomentar buenas prácticas de programación y documentación.
+## Contenidos
+# Fundamentos de C++
+- **Variables y constantes.
+- **Operadores.
+- **Estructuras alternativas.
+- **Estructuras de repetición.
+- **Funciones.
+- **Vectores y arrays.
 
-## 🧩 ¿Qué encontrarás aquí?
-- **Ejemplos básicos**: manejo de pines digitales, analógicos, PWM, interrupciones.
-- **Proyectos intermedios**: sensores de temperatura, servomotores, displays LCD, comunicación serial.
-- **Explicaciones detalladas** de cada sketch y su funcionamiento.
-- **Diagramas y esquemas** para facilitar el montaje.
-
-## 🛠️ Tecnologías utilizadas
-- **Arduino Uno**
-- **Lenguaje C++**
-- **Tinkercad**
-- **Bibliotecas oficiales**
