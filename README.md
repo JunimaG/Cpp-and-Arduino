@@ -17,7 +17,11 @@ Repositorio dedicado al estudio y la práctica de programación en C++, junto co
 - Vectores y arrays.
 ## Electrónica y Arduino
 - Resistencias.
-- Práctica de control de proximidad con servomotor.
+-  Encendido de led comun.
+-  Semáforo con led.
+-  Motor con potenciometro.
+-  Encendido de led rgb.
+-  Servo de proximidad con servo motor.
 ## Contenidos complementarios
 - Trigonometría básica.
 - Números primos.
