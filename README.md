@@ -8,17 +8,13 @@ Repositorio dedicado al estudio y la práctica de programación en C++, junto co
 
 # Contenidos
 ## Fundamentos de C++
+- Comunicación serial.
 - Variables y constantes.
 - Operadores.
 - Estructuras alternativas.
 - Estructuras de repetición.
 - Funciones.
 - Vectores y arrays.
-## Programación y ejercicios
-- Comunicación serial.
-- Resolución de ejercicios de lógica y programación.
-- Números primos.
-- Prácticas y modelos de evaluación.
 ## Electrónica y Arduino
 - Resistencias.
 - Práctica de control de proximidad con servomotor.
