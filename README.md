@@ -20,7 +20,11 @@ Repositorio dedicado al estudio y la práctica de programación en C++, junto co
 - Práctica de control de proximidad con servomotor.
 ## Contenidos complementarios
 - Trigonometría básica.
+- Números primos.
 
 # Tecnologías
 - Lenguaje de programación: C++.
 - Plataforma electrónica: Arduino Uno.
+- Simulación: Tinkercad.
+- Entorno de desarrollo: Arduino IDE.
+- Bibliotecas: bibliotecas utilizadas en los distintos proyectos.
